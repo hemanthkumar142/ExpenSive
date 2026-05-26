@@ -1,0 +1,21 @@
+{
+  "name": "ethereal-estate",
+  "version": "1.0.0",
+  "description": "Ethereal Estate - Luxury Property Management Web Application",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build step required for static site'"
+  },
+  "keywords": [
+    "real-estate",
+    "luxury",
+    "property",
+    "estate"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
